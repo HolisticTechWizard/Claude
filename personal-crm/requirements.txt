@@ -1,0 +1,29 @@
+# Google APIs
+google-auth>=2.22.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
+google-api-python-client>=2.108.0
+
+# Box (optional – only needed for Box document linking)
+boxsdk>=3.9.2
+
+# Vector embeddings for NLQ
+sentence-transformers>=2.7.0
+numpy>=1.24.0
+
+# CLI & pretty output
+click>=8.1.7
+rich>=13.7.0
+
+# Fuzzy matching for duplicate detection
+rapidfuzz>=3.5.2
+
+# HTML parsing (email bodies)
+beautifulsoup4>=4.12.3
+lxml>=4.9.4
+
+# Date parsing
+python-dateutil>=2.8.2
+
+# Config / env
+python-dotenv>=1.0.0
