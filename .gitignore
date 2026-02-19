@@ -1,0 +1,21 @@
+# Environment
+.env
+
+# Google OAuth tokens (contain private access tokens)
+credentials/google_token.json
+credentials/*.json
+!credentials/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+logs/
